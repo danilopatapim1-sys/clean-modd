@@ -210,7 +210,7 @@ public class HudRender {
         ctx.drawText(tr, current + " ms", w - tr.getWidth(current + " ms") - 4, 3,
                 current < 80 ? 0xFF8FE3A0 : current < 150 ? 0xFFFFC66D : 0xFFFF7777, true);
         int graphTop = 16, graphBottom = 29, graphH = graphBottom - graphTop;
-        ctx.fill(4, graphBottom, w - 4, graphBottom + 1, 0x557FFFFFFF);
+        ctx.fill(4, graphBottom, w - 4, graphBottom + 1, 0x557FFFFF);
         for (int i = 0; i < pingCount; i++) {
             int idx = (pingHead - pingCount + i + PING_HISTORY.length) % PING_HISTORY.length;
             int value = Math.max(0, PING_HISTORY[idx]);
